@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "cory33ops_giveaways",
+  "version": "1.0.0",
+  "name": "Cory33op's Giveaways",
+  "description": "Twitch giveaways with minigames. Viewers type !join.",
+  "environment": "client",
+  "entrypoints": { "client": ["cory.giveaways.Client"] },
+  "depends": { "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
